@@ -91,7 +91,7 @@ def get_columns():
         },
         {
             "fieldname": "remark",
-            "label": _("Remark"),
+            "label": _("Indent Remark"),
             "fieldtype": "Data",
             "width": 260,
         },
